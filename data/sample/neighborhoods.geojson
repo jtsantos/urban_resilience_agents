@@ -1,0 +1,286 @@
+{
+  "type": "FeatureCollection",
+  "crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "NB01",
+        "name": "Jardim das Palmeiras",
+        "population": 12400,
+        "area_km2": 2.1,
+        "income_per_capita_brl": 820,
+        "flood_risk": 0.88,
+        "heat_index": 0.62,
+        "vulnerability_index": 0.81,
+        "infrastructure_deficit": 0.74,
+        "drainage_coverage_pct": 28,
+        "green_area_pct": 4,
+        "critical_facilities": ["UBS Jardim das Palmeiras", "EMEF São Jorge"],
+        "land_use": "residential_low_income",
+        "zoning": "ZEIS-1",
+        "flood_events_10y": 9
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-47.082, -22.915], [-47.071, -22.915],
+          [-47.071, -22.906], [-47.082, -22.906],
+          [-47.082, -22.915]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "NB02",
+        "name": "Vila Nova Santos",
+        "population": 8900,
+        "area_km2": 1.7,
+        "income_per_capita_brl": 1450,
+        "flood_risk": 0.47,
+        "heat_index": 0.71,
+        "vulnerability_index": 0.44,
+        "infrastructure_deficit": 0.38,
+        "drainage_coverage_pct": 62,
+        "green_area_pct": 11,
+        "critical_facilities": ["EMEF Vila Nova"],
+        "land_use": "residential_medium",
+        "zoning": "ZM-2",
+        "flood_events_10y": 3
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-47.070, -22.915], [-47.059, -22.915],
+          [-47.059, -22.906], [-47.070, -22.906],
+          [-47.070, -22.915]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "NB03",
+        "name": "Bairro do Pinheiro",
+        "population": 6200,
+        "area_km2": 3.4,
+        "income_per_capita_brl": 3200,
+        "flood_risk": 0.18,
+        "heat_index": 0.31,
+        "vulnerability_index": 0.14,
+        "infrastructure_deficit": 0.09,
+        "drainage_coverage_pct": 91,
+        "green_area_pct": 34,
+        "critical_facilities": ["Hospital Regional"],
+        "land_use": "residential_high_income",
+        "zoning": "ZR-2",
+        "flood_events_10y": 0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-47.082, -22.905], [-47.071, -22.905],
+          [-47.071, -22.896], [-47.082, -22.896],
+          [-47.082, -22.905]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "NB04",
+        "name": "Conjunto Habitacional Central",
+        "population": 18700,
+        "area_km2": 1.9,
+        "income_per_capita_brl": 640,
+        "flood_risk": 0.65,
+        "heat_index": 0.79,
+        "vulnerability_index": 0.87,
+        "infrastructure_deficit": 0.82,
+        "drainage_coverage_pct": 21,
+        "green_area_pct": 2,
+        "critical_facilities": ["UBS Central", "EMEI Girassol", "EMEF 1º de Maio"],
+        "land_use": "residential_low_income",
+        "zoning": "ZEIS-2",
+        "flood_events_10y": 6
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-47.070, -22.905], [-47.059, -22.905],
+          [-47.059, -22.896], [-47.070, -22.896],
+          [-47.070, -22.905]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "NB05",
+        "name": "Parque Industrial",
+        "population": 4100,
+        "area_km2": 5.2,
+        "income_per_capita_brl": 2100,
+        "flood_risk": 0.52,
+        "heat_index": 0.83,
+        "vulnerability_index": 0.31,
+        "infrastructure_deficit": 0.22,
+        "drainage_coverage_pct": 55,
+        "green_area_pct": 5,
+        "critical_facilities": [],
+        "land_use": "industrial",
+        "zoning": "ZI",
+        "flood_events_10y": 4
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-47.058, -22.915], [-47.047, -22.915],
+          [-47.047, -22.906], [-47.058, -22.906],
+          [-47.058, -22.915]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "NB06",
+        "name": "Alto da Boa Vista",
+        "population": 5500,
+        "area_km2": 4.1,
+        "income_per_capita_brl": 4800,
+        "flood_risk": 0.12,
+        "heat_index": 0.22,
+        "vulnerability_index": 0.09,
+        "infrastructure_deficit": 0.05,
+        "drainage_coverage_pct": 97,
+        "green_area_pct": 52,
+        "critical_facilities": [],
+        "land_use": "residential_high_income",
+        "zoning": "ZR-1",
+        "flood_events_10y": 0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-47.058, -22.905], [-47.047, -22.905],
+          [-47.047, -22.896], [-47.058, -22.896],
+          [-47.058, -22.905]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "NB07",
+        "name": "Baixada dos Rios",
+        "population": 15200,
+        "area_km2": 2.8,
+        "income_per_capita_brl": 590,
+        "flood_risk": 0.97,
+        "heat_index": 0.55,
+        "vulnerability_index": 0.91,
+        "infrastructure_deficit": 0.89,
+        "drainage_coverage_pct": 8,
+        "green_area_pct": 1,
+        "critical_facilities": ["UBS Baixada", "EMEF Rio Verde"],
+        "land_use": "residential_low_income",
+        "zoning": "ZEIS-1",
+        "flood_events_10y": 12
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-47.082, -22.925], [-47.071, -22.925],
+          [-47.071, -22.916], [-47.082, -22.916],
+          [-47.082, -22.925]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "NB08",
+        "name": "Centro Histórico",
+        "population": 9800,
+        "area_km2": 1.2,
+        "income_per_capita_brl": 2600,
+        "flood_risk": 0.41,
+        "heat_index": 0.67,
+        "vulnerability_index": 0.35,
+        "infrastructure_deficit": 0.28,
+        "drainage_coverage_pct": 74,
+        "green_area_pct": 8,
+        "critical_facilities": ["Hospital Central", "Prefeitura Municipal"],
+        "land_use": "mixed_central",
+        "zoning": "ZC",
+        "flood_events_10y": 2
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-47.070, -22.925], [-47.059, -22.925],
+          [-47.059, -22.916], [-47.070, -22.916],
+          [-47.070, -22.925]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "NB09",
+        "name": "Vila Esperança",
+        "population": 13600,
+        "area_km2": 2.0,
+        "income_per_capita_brl": 710,
+        "flood_risk": 0.79,
+        "heat_index": 0.73,
+        "vulnerability_index": 0.83,
+        "infrastructure_deficit": 0.77,
+        "drainage_coverage_pct": 19,
+        "green_area_pct": 3,
+        "critical_facilities": ["UBS Esperança", "EMEF Paulo Freire"],
+        "land_use": "residential_low_income",
+        "zoning": "ZEIS-1",
+        "flood_events_10y": 8
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-47.058, -22.925], [-47.047, -22.925],
+          [-47.047, -22.916], [-47.058, -22.916],
+          [-47.058, -22.925]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "NB10",
+        "name": "Morro do Cruzeiro",
+        "population": 10300,
+        "area_km2": 3.6,
+        "income_per_capita_brl": 880,
+        "flood_risk": 0.58,
+        "heat_index": 0.48,
+        "vulnerability_index": 0.72,
+        "infrastructure_deficit": 0.68,
+        "drainage_coverage_pct": 33,
+        "green_area_pct": 14,
+        "critical_facilities": ["UBS Cruzeiro"],
+        "land_use": "residential_low_income",
+        "zoning": "ZEIS-3",
+        "flood_events_10y": 5
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-47.082, -22.895], [-47.059, -22.895],
+          [-47.059, -22.886], [-47.082, -22.886],
+          [-47.082, -22.895]
+        ]]
+      }
+    }
+  ]
+}

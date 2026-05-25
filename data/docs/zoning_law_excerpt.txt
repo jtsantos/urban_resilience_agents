@@ -1,0 +1,85 @@
+LEI COMPLEMENTAR DE USO E OCUPAÇÃO DO SOLO — EXCERPT
+(Simulated document for demonstration purposes)
+
+CAPÍTULO I — DAS DISPOSIÇÕES GERAIS
+
+Art. 1. Esta Lei Complementar estabelece normas para o parcelamento, uso e ocupação
+do solo no Município, em consonância com as diretrizes do Plano Diretor Municipal,
+do Estatuto da Cidade (Lei Federal 10.257/2001) e do Código Florestal (Lei Federal
+12.651/2012).
+
+CAPÍTULO II — DO ZONEAMENTO
+
+Art. 8. O território municipal divide-se nas seguintes zonas:
+I — ZR-1: Zona Residencial 1 — uso exclusivamente residencial unifamiliar, taxa de
+ocupação máxima 40%, coeficiente de aproveitamento 1,0;
+II — ZR-2: Zona Residencial 2 — uso residencial unifamiliar e multifamiliar de baixa
+densidade, taxa de ocupação máxima 50%, coeficiente de aproveitamento 1,5;
+III — ZM-2: Zona Mista 2 — uso misto residencial e comercial de médio porte,
+taxa de ocupação máxima 60%, coeficiente de aproveitamento 2,0;
+IV — ZC: Zona Central — uso misto de alta diversidade funcional, taxa de ocupação
+máxima 70%, coeficiente de aproveitamento 3,0;
+V — ZI: Zona Industrial — uso industrial e logístico, taxa de ocupação máxima 65%,
+coeficiente de aproveitamento 1,5;
+VI — ZEIS-1, ZEIS-2, ZEIS-3: Zonas Especiais de Interesse Social conforme Plano Diretor.
+
+CAPÍTULO III — DAS ÁREAS DE PROTEÇÃO AMBIENTAL
+
+Art. 15. São Áreas de Preservação Permanente (APP) no território municipal:
+I — as faixas marginais de qualquer curso d'água natural perene ou intermitente,
+excluídos os efêmeros, desde a borda da calha do leito regular, com largura mínima
+de 30 metros para rios de até 10 metros de largura;
+II — as áreas no entorno de nascentes e olhos d'água perenes, num raio de 50 metros;
+III — as encostas com declividade superior a 45°;
+IV — os topos de morros e montes acima de 100 metros de altura.
+
+Art. 16. Nas APP é vedada qualquer supressão de vegetação nativa, sendo permitidas
+apenas obras emergenciais de infraestrutura pública com aprovação prévia do órgão
+ambiental municipal.
+
+CAPÍTULO IV — DAS NORMAS PARA ÁREAS DE RISCO
+
+Art. 22. As áreas identificadas como de risco alto ou muito alto no Mapeamento
+Municipal de Áreas de Risco (MMAR) estão sujeitas às seguintes restrições:
+I — proibição de novos parcelamentos do solo;
+II — proibição de regularização fundiária sem execução prévia de obras de mitigação;
+III — obrigatoriedade de Estudo de Impacto de Vizinhança (EIV) para qualquer
+intervenção de grande porte (acima de 2.000 m²).
+
+Art. 23. Para fins desta Lei, classificam-se como:
+I — risco alto: índice de risco entre 0,60 e 0,79 na escala municipal de risco de
+inundação;
+II — risco muito alto: índice de risco igual ou superior a 0,80;
+III — risco médio: índice entre 0,40 e 0,59;
+IV — risco baixo: índice inferior a 0,40.
+
+Art. 24. Intervenções de drenagem em áreas classificadas como ZEIS são passíveis de
+financiamento pelo FMHIS mediante aprovação do Conselho Municipal de Habitação,
+dispensando Estudo de Impacto de Vizinhança para obras de até 500 metros lineares.
+
+CAPÍTULO V — DA MOBILIDADE E DO SISTEMA VIÁRIO
+
+Art. 31. As Vias Estruturais de Emergência (VEE) classificadas no Plano de
+Mobilidade Municipal não poderão ter sua capacidade reduzida permanentemente.
+Em obras com duração superior a 15 dias corridos em VEE, o órgão executor deverá
+apresentar plano de desvio aprovado pela Secretaria de Mobilidade Urbana.
+
+Art. 32. Projetos de macro-drenagem que impliquem na abertura de valas ou galerias
+com extensão superior a 200 metros em vias públicas deverão incluir obrigatoriamente:
+I — readequação do sistema de sinalização viária;
+II — garantia de acessibilidade para pedestres e pessoas com mobilidade reduzida;
+III — recomposição do pavimento com material permeável ou semipermeável em pelo
+menos 30% da área trabalhada.
+
+CAPÍTULO VI — DAS PENALIDADES
+
+Art. 45. O descumprimento das normas desta Lei sujeitará o infrator às seguintes
+penalidades, sem prejuízo das sanções civis e penais cabíveis:
+I — advertência, para irregularidades de baixo impacto passíveis de correção imediata;
+II — multa de R$ 5.000,00 a R$ 500.000,00, graduada conforme a gravidade da
+infração e o porte do empreendimento;
+III — embargo da obra;
+IV — demolição, às expensas do infrator, quando a construção irregular não puder
+ser regularizada.
+
+END OF EXCERPT

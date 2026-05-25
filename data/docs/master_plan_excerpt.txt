@@ -1,0 +1,73 @@
+PLANO DIRETOR PARTICIPATIVO DO MUNICÍPIO — EXCERPT
+(Simulated document for demonstration purposes)
+
+TÍTULO IV — DA POLÍTICA DE HABITAÇÃO E REGULARIZAÇÃO FUNDIÁRIA
+
+Art. 47. São Zonas Especiais de Interesse Social (ZEIS) os imóveis não edificados,
+subutilizados ou não utilizados, necessários à implantação de programas habitacionais
+de interesse social, e os imóveis edificados de uso predominantemente habitacional,
+habitados por população de baixa renda, sujeitos a melhorias urbanas e regularização
+fundiária.
+
+Art. 48. As ZEIS classificam-se em:
+I — ZEIS-1: áreas ocupadas por população de baixa renda, abrangendo favelas,
+loteamentos precários e empreendimentos habitacionais de interesse social, onde haja
+interesse público em promover a urbanização e/ou a regularização jurídica da posse da
+terra;
+II — ZEIS-2: áreas com predominância de terrenos ou edificações subutilizados,
+destinados à implantação de programas habitacionais de interesse social, bem como
+equipamentos, espaços verdes e outras melhorias de caráter público;
+III — ZEIS-3: áreas em que o Poder Público tenha implantado conjuntos habitacionais
+e que necessitem de complementação da urbanização, regularização fundiária e
+manutenção dos espaços públicos e dos equipamentos.
+
+TÍTULO V — DA POLÍTICA AMBIENTAL E DO SANEAMENTO BÁSICO
+
+Art. 62. O Município adotará como diretriz prioritária a implantação de infraestrutura
+de drenagem urbana sustentável, com especial atenção às áreas de risco de inundação
+mapeadas no Plano Municipal de Redução de Riscos (PMRR).
+
+Art. 63. Nas áreas classificadas como de alto risco de inundação (índice ≥ 0,70 na
+escala municipal), ficam vedadas:
+I — novas edificações sem sistema individual de captação e retardo do escoamento
+pluvial;
+II — impermeabilização de mais de 60% do lote;
+III — supressão de cobertura vegetal nativa em faixa de 30 metros de margens de
+cursos d'água.
+
+Art. 64. O Programa de Urbanização de Favelas priorizará, em ordem de urgência:
+I — a execução de obras de drenagem e canalização em áreas com histórico de
+inundações recorrentes (≥ 5 eventos nos últimos 10 anos);
+II — a implantação de sistemas de alerta precoce de cheias integrados ao Defesa Civil
+municipal;
+III — a relocação habitacional apenas quando comprovada a inviabilidade técnica de
+urbanização no local.
+
+Art. 65. São consideradas áreas prioritárias para intervenção imediata os bairros que
+cumulativamente apresentem:
+a) índice de vulnerabilidade socioespacial superior a 0,70;
+b) cobertura de drenagem inferior a 40%;
+c) ocorrência de inundações em pelo menos 5 dos últimos 10 anos.
+
+TÍTULO VI — DA MOBILIDADE URBANA
+
+Art. 71. As intervenções de infraestrutura urbana deverão garantir a acessibilidade
+às rotas de evacuação definidas pelo Plano Municipal de Proteção e Defesa Civil.
+
+Art. 72. Em situações de risco iminente, os corredores viários classificados como
+Vias Estruturais de Emergência (VEE) não poderão ter capacidade reduzida por obras
+ou obstruções sem aprovação prévia da Secretaria Municipal de Segurança Urbana.
+
+TÍTULO VII — DAS DISPOSIÇÕES FINANCEIRAS
+
+Art. 89. Os recursos do Fundo Municipal de Habitação de Interesse Social (FMHIS)
+serão aplicados preferencialmente em:
+I — urbanização e regularização de ZEIS-1;
+II — obras de drenagem em assentamentos precários;
+III — programas de monitoramento e alerta de riscos climáticos.
+
+Art. 90. O custo unitário de referência para obras de drenagem urbana sustentável
+(trincheiras, bacias de detenção, pavimento permeável) é de R$ 280.000/km linear,
+conforme tabela SINAPI vigente, podendo variar em ±25% conforme complexidade.
+
+END OF EXCERPT

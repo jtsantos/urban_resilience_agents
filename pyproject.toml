@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "urban-resilience-agents"
+version = "0.1.0"
+description = "Agentic AI framework for urban resilience planning decision support"
+requires-python = ">=3.11"
+dependencies = [
+    "openai>=1.30",
+    "streamlit>=1.35",
+    "geopandas>=0.14",
+    "chromadb>=0.5",
+    "matplotlib>=3.8",
+    "numpy>=1.26",
+    "pandas>=2.2",
+    "python-dotenv>=1.0",
+    "shapely>=2.0",
+    "plotly>=5.22",
+    "folium>=0.17",
+    "streamlit-folium>=0.20",
+    "tiktoken>=0.7",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["agents*", "tools*", "demo*"]

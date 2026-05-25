@@ -1,5 +1,12 @@
 .env
 .env.*
+!.env.example
 .claude/
 claude.md
+CLAUDE.md
 .venv/
+venv/
+__pycache__/
+*.pyc
+*.egg-info/
+demo/runs/
