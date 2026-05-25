@@ -98,7 +98,7 @@ If you use this repository in academic work, please cite the companion paper:
 
 ```bibtex
 @inproceedings{santos2026agenticai,
-  author    = {Santos, João Tadeu and others},
+  author    = {Santos, João Tadeu Alves dos},
   title     = {Inteligência Artificial Agêntica para Suporte à Tomada de Decisão
                Pública no Planejamento Urbano Resiliente},
   booktitle = {Anais do PLURIS 2026 -- 12.º Congresso Luso-Brasileiro para
@@ -110,7 +110,7 @@ If you use this repository in academic work, please cite the companion paper:
 
 Or in plain text:
 
-> Santos, J. T. et al. (2026). *Inteligência Artificial Agêntica para Suporte à Tomada de Decisão Pública no Planejamento Urbano Resiliente*. In Anais do PLURIS 2026. Available at: https://github.com/your-org/urban-resilience-agents
+> Santos, J. T. A. (2026). *Inteligência Artificial Agêntica para Suporte à Tomada de Decisão Pública no Planejamento Urbano Resiliente*. In Anais do PLURIS 2026. Available at: https://github.com/your-org/urban-resilience-agents
 
 ---
 
@@ -155,7 +155,7 @@ Se utilizar este repositório em trabalho acadêmico, cite o artigo de referênc
 
 ```bibtex
 @inproceedings{santos2026agenticai,
-  author    = {Santos, João Tadeu and others},
+  author    = {Santos, João Tadeu Alves dos},
   title     = {Inteligência Artificial Agêntica para Suporte à Tomada de Decisão
                Pública no Planejamento Urbano Resiliente},
   booktitle = {Anais do PLURIS 2026 -- 12.º Congresso Luso-Brasileiro para
@@ -167,4 +167,4 @@ Se utilizar este repositório em trabalho acadêmico, cite o artigo de referênc
 
 Ou em texto corrido:
 
-> Santos, J. T. et al. (2026). *Inteligência Artificial Agêntica para Suporte à Tomada de Decisão Pública no Planejamento Urbano Resiliente*. In Anais do PLURIS 2026. Disponível em: https://github.com/your-org/urban-resilience-agents
+> Santos, J. T. A. et al. (2026). *Inteligência Artificial Agêntica para Suporte à Tomada de Decisão Pública no Planejamento Urbano Resiliente*. In Anais do PLURIS 2026. Disponível em: https://github.com/your-org/urban-resilience-agents
