@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "Urban Resilience Agents: Conference Version"
+abstract: >-
+  Research prototype of a six-layer agentic AI architecture to support public
+  decision-making in urban resilience planning, using synthetic data.
+authors:
+  - family-names: "Santos"
+    given-names: "João Tadeu Alves dos"
+version: "0.1.0-alpha"
+license: MIT
+repository-code: "https://github.com/jtsantos/urban_resilience_agents"
+keywords:
+  - agentic AI
+  - multi-agent systems
+  - urban resilience
+  - urban planning
+  - decision support
+references:
+  - type: conference-paper
+    title: "Inteligência Artificial Agêntica para Suporte à Tomada de Decisão Pública no Planejamento Urbano Resiliente"
+    authors:
+      - family-names: "Santos"
+        given-names: "João Tadeu Alves dos"
+    year: 2026
+    collection-title: "Pluris 2026: Anais do 11º Congresso Luso-Brasileiro para o Planeamento Urbano, Regional, Integrado e Sustentável"
+    collection-doi: "10.21814/pluris26"

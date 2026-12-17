@@ -8,7 +8,7 @@
 
 A working prototype of a **six-layer agentic AI architecture** for supporting public decision-making in urban resilience planning. Built as the demo companion to:
 
-> *"Inteligência Artificial Agêntica para Suporte à Tomada de Decisão Pública no Planejamento Urbano Resiliente"* — submitted to PLURIS 2026.
+> *"Inteligência Artificial Agêntica para Suporte à Tomada de Decisão Pública no Planejamento Urbano Resiliente"* — presented at PLURIS 2026 ([proceedings](https://doi.org/10.21814/pluris26)).
 
 The system takes a natural-language problem statement from a public manager (e.g., *"Prioritize drainage interventions considering flood risk and social vulnerability"*) and produces **three alternative intervention scenarios** with explicit trade-offs, data gaps, and confidence scores — so the human decision-maker can choose, not the machine.
 
@@ -41,8 +41,8 @@ Layer 6  →  Human Oversight               (reasoning log + audit trail)
 
 ```bash
 # 1. Clone
-git clone https://github.com/your-org/urban-resilience-agents
-cd urban-resilience-agents
+git clone https://github.com/jtsantos/urban_resilience_agents
+cd urban_resilience_agents
 
 # 2. Install
 pip install -e .
@@ -101,16 +101,16 @@ If you use this repository in academic work, please cite the companion paper:
   author    = {Santos, João Tadeu Alves dos},
   title     = {Inteligência Artificial Agêntica para Suporte à Tomada de Decisão
                Pública no Planejamento Urbano Resiliente},
-  booktitle = {Anais do PLURIS 2026 -- 12.º Congresso Luso-Brasileiro para
+  booktitle = {Anais do PLURIS 2026 -- 11.º Congresso Luso-Brasileiro para
                o Planeamento Urbano, Regional, Integrado e Sustentável},
   year      = {2026},
-  url       = {https://github.com/your-org/urban-resilience-agents}
+  url       = {https://github.com/jtsantos/urban_resilience_agents}
 }
 ```
 
 Or in plain text:
 
-> Santos, J. T. A. (2026). *Inteligência Artificial Agêntica para Suporte à Tomada de Decisão Pública no Planejamento Urbano Resiliente*. In Anais do PLURIS 2026. Available at: https://github.com/your-org/urban-resilience-agents
+> Santos, J. T. A. (2026). *Inteligência Artificial Agêntica para Suporte à Tomada de Decisão Pública no Planejamento Urbano Resiliente*. In Anais do PLURIS 2026. Available at: https://github.com/jtsantos/urban_resilience_agents
 
 ---
 
@@ -126,7 +126,7 @@ MIT. See `LICENSE`.
 
 ## Visão Geral
 
-Protótipo funcional de uma **arquitetura agêntica de IA em seis camadas** para apoio à tomada de decisão pública no planejamento urbano resiliente. Desenvolvido como demo do artigo submetido ao PLURIS 2026:
+Protótipo funcional de uma **arquitetura agêntica de IA em seis camadas** para apoio à tomada de decisão pública no planejamento urbano resiliente. Desenvolvido como demo do artigo apresentado no PLURIS 2026 ([anais](https://doi.org/10.21814/pluris26)):
 
 > *"Inteligência Artificial Agêntica para Suporte à Tomada de Decisão Pública no Planejamento Urbano Resiliente"*
 
@@ -158,13 +158,13 @@ Se utilizar este repositório em trabalho acadêmico, cite o artigo de referênc
   author    = {Santos, João Tadeu Alves dos},
   title     = {Inteligência Artificial Agêntica para Suporte à Tomada de Decisão
                Pública no Planejamento Urbano Resiliente},
-  booktitle = {Anais do PLURIS 2026 -- 12.º Congresso Luso-Brasileiro para
+  booktitle = {Anais do PLURIS 2026 -- 11.º Congresso Luso-Brasileiro para
                o Planeamento Urbano, Regional, Integrado e Sustentável},
   year      = {2026},
-  url       = {https://github.com/your-org/urban-resilience-agents}
+  url       = {https://github.com/jtsantos/urban_resilience_agents}
 }
 ```
 
 Ou em texto corrido:
 
-> Santos, J. T. A. et al. (2026). *Inteligência Artificial Agêntica para Suporte à Tomada de Decisão Pública no Planejamento Urbano Resiliente*. In Anais do PLURIS 2026. Disponível em: https://github.com/your-org/urban-resilience-agents
+> Santos, J. T. A. et al. (2026). *Inteligência Artificial Agêntica para Suporte à Tomada de Decisão Pública no Planejamento Urbano Resiliente*. In Anais do PLURIS 2026. Disponível em: https://github.com/jtsantos/urban_resilience_agents
