@@ -8,6 +8,10 @@
 
 ## Overview
 
+**Where should a city act first against floods and heat?** A public manager types that question in plain language, and a team of AI agents examines climate risk, geography, mobility, social vulnerability and planning law. The system answers with three intervention scenarios, side by side, showing what each one gains, what it gives up and what data is missing. It does not recommend any of them: the decision stays with the manager.
+
+This is a research prototype that runs on synthetic data for 10 fictional neighborhoods. It is not meant for real planning decisions.
+
 A working prototype of a **six-layer agentic AI architecture** for supporting public decision-making in urban resilience planning. Built as the demo companion to:
 
 > *"Inteligência Artificial Agêntica para Suporte à Tomada de Decisão Pública no Planejamento Urbano Resiliente"* — presented at PLURIS 2026 ([proceedings](https://doi.org/10.21814/pluris26)).
@@ -127,6 +131,10 @@ MIT. See `LICENSE`.
 # Urban Resilience Agents (Português)
 
 ## Visão Geral
+
+**Onde a cidade deve agir primeiro contra enchentes e calor?** O gestor público escreve essa pergunta em linguagem comum, e uma equipe de agentes de IA analisa risco climático, território, mobilidade, vulnerabilidade social e legislação urbanística. O sistema responde com três cenários de intervenção lado a lado, mostrando o que cada um ganha, do que abre mão e quais dados faltam. Ele não recomenda nenhum: a decisão continua sendo do gestor.
+
+É um protótipo de pesquisa que usa dados sintéticos de 10 bairros fictícios. Não deve ser usado em decisões reais de planejamento.
 
 Protótipo funcional de uma **arquitetura agêntica de IA em seis camadas** para apoio à tomada de decisão pública no planejamento urbano resiliente. Desenvolvido como demo do artigo apresentado no PLURIS 2026 ([anais](https://doi.org/10.21814/pluris26)):
 
