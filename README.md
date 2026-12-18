@@ -1,5 +1,7 @@
 # Urban Resilience Agents
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25364178.svg)](https://doi.org/10.5281/zenodo.25364178)
+
 **English** | [Português](#português)
 
 ---

@@ -9,6 +9,15 @@ authors:
   - family-names: "Santos"
     given-names: "João Tadeu Alves dos"
 version: "0.1.0-alpha"
+date-released: "2026-12-18"
+doi: "10.5281/zenodo.25364178"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25364178"
+    description: "All versions"
+  - type: doi
+    value: "10.5281/zenodo.25364179"
+    description: "Version v0.1.0-alpha"
 license: MIT
 repository-code: "https://github.com/jtsantos/urban_resilience_agents"
 keywords:
